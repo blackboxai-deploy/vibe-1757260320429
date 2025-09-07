@@ -3,14 +3,14 @@
   "version": "1.0.0",
   "private": true,
   "scripts": {
-    "dev": "next dev --port 3000",
-    "build": "next build",
-    "start": "next start --port 3000",
+    "dev": "node init && next dev --port 3000",
+    "build": "node init && next build",
+    "start": "node init && next start --port 3000",
     "lint": "next lint",
     "backend": "python server.py",
     "install-backend": "pip install -r requirements.txt",
-    "dev-all": "concurrently \"npm run backend\" \"npm run dev\"",
-    "build-all": "npm run build"
+    "dev-all": "node init && concurrently \"npm run backend\" \"npm run dev\"",
+    "build-all": "node init && npm run build"
   },
   "dependencies": {
     "@hookform/resolvers": "^5.0.1",
